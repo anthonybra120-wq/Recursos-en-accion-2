@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Recursos en Acción</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎮 Recursos en Acción</h1>
+  <p>Juego educativo sobre recursos didácticos</p>
+
+  <div id="juego">
+    <h2 id="nivel"></h2>
+    <p id="pregunta"></p>
+    <div id="opciones"></div>
+    <p id="resultado"></p>
+    <button id="siguiente" onclick="siguientePregunta()">➡️ Siguiente</button>
+  </div>
+
+  <div id="sopa" style="display:none;">
+    <h2>🧩 Nivel 7: Sopa de Letras</h2>
+    <p>Encuentra las palabras relacionadas con recursos didácticos:</p>
+    <canvas id="sopaCanvas" width="400" height="400"></canvas>
+    <p id="palabras">Palabras: FUNDAMENTOS, DIDACTICO, TECNOLOGIA, INTERNET</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
